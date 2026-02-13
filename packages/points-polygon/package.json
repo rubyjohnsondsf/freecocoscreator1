@@ -1,0 +1,8 @@
+{
+  "name": "points-polygon",
+  "version": "0.0.1",
+  "gizmos": {
+    "FloorShapeEdit": "packages://points-polygon/main.js",
+    "RegionalEditor": "packages://points-polygon/regionaleditor.js"
+  }
+}
